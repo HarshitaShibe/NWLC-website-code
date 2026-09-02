@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/*
+  Optional (nice for the rest of the site): expose the NWLC palette as Tailwind
+  v4 utility colours — e.g. bg-nwlc-deep, text-nwlc-light, border-nwlc-slate.
+  The hero and navbar use inline hex, so they DON'T need this — it's only here
+  so future sections can use named classes instead of raw hex.
+*/
+@theme {
+  --color-nwlc-light: #bdd3de;
+  --color-nwlc-slate: #3f5866;
+  --color-nwlc-deep: #2a3a42;
+  --color-nwlc-off-white: #f5f7f7;
+  --color-nwlc-white: #ffffff;
+}
+
+:root {
+  --nwlc-light: #bdd3de;
+  --nwlc-slate: #3f5866;
+  --nwlc-deep: #2a3a42;
+  --nwlc-off-white: #f5f7f7;
+  --nwlc-white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  /* Deep slate so there's no light flash before the hero paints */
+  background: var(--nwlc-deep);
+  color: var(--nwlc-off-white);
+  /* Brand typeface applied globally (components also set it inline) */
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
