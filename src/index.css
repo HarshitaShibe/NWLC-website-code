@@ -40,3 +40,21 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+/* -------------------------------------------------------------------------
+   Global scrollbar hide — applied to EVERY scrolling element (the page/document
+   AND any nested container, e.g. the mobile-menu <nav> in navbar.tsx). Scrolling
+   stays fully functional (wheel, touch, keyboard); only the visible track/thumb
+   is removed. Universal `*` + !important so nothing (page overflow-x:hidden side
+   effects, nested overflow-y-auto, component styles) can re-introduce a bar.
+   ------------------------------------------------------------------------- */
+* {
+  scrollbar-width: none;            /* Firefox */
+  -ms-overflow-style: none;         /* old Edge / IE */
+}
+
+*::-webkit-scrollbar {
+  width: 0 !important;
+  height: 0 !important;
+  display: none !important;         /* Chrome / Safari / new Edge */
+}

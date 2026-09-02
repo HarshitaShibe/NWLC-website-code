@@ -232,17 +232,6 @@ export default function Navbar() {
       <style>{`
         *, *::before, *::after { box-sizing: border-box; }
         html, body { overflow-x: hidden; max-width: 100%; }
-        html, body, #root {
-          scrollbar-width: none !important;
-          -ms-overflow-style: none !important;
-        }
-        html::-webkit-scrollbar,
-        body::-webkit-scrollbar,
-        #root::-webkit-scrollbar {
-          width: 0 !important;
-          height: 0 !important;
-          display: none !important;
-        }
       `}</style>
       <motion.header
         initial={reduce ? false : { opacity: 0, y: -20 }}
