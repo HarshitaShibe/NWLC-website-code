@@ -221,7 +221,7 @@ export default function Footer() {
       {/* Copyright strip — full-bleed band, own background, Greenbit-style */}
       <div className="mt-0.5 -mx-10" style={{ backgroundColor: 'var(--f-strip-bg)' }}>
         <p className="footer-strip px-6 py-3.5 text-center text-[0.8rem] sm:px-10" style={{ color: 'var(--f-strip-fg)' }}>
-          <span className="block sm:inline">2025 &copy; North West Legal Consultants.</span>
+          <span className="block sm:inline">{new Date().getFullYear()} &copy; North West Legal Consultants.</span>
           <span className="mt-1 block sm:mt-0 sm:inline">
             {' '}All rights reserved. <Link to="/privacy-policy" className="underline-offset-2 hover:underline">Privacy Policy</Link> | <Link to="/terms-of-use" className="underline-offset-2 hover:underline">Terms</Link>
           </span>
