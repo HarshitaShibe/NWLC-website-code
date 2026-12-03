@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react'
+import { useEffect, useRef } from 'react'
 
 function cx(...classes: (string | undefined | false)[]) {
   return classes.filter(Boolean).join(' ')
